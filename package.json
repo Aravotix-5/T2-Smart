@@ -1,0 +1,12 @@
+{
+  "name": "aravotix-creative-studio",
+  "productName": "Aravotix Creative Studio",
+  "version": "1.0.0",
+  "description": "Free local creative studio",
+  "author": "Aravotix",
+  "homepage": "https://aravotix.invalid",
+  "private": true,
+  "main": "src/main.js",
+  "scripts": { "test": "node --test test/storage.test.js" },
+  "devDependencies": { "electron": "45.6.1", "electron-builder": "26.18.0" }
+}
