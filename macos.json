@@ -1,3 +1,0 @@
-{ "appId": "com.aravotix.studio", "directories": { "output": "dist" }, "files": ["src/**/*", "package.json"],
-  "mac": { "target": [{ "target": "dmg", "arch": ["x64", "arm64"] }], "identity": "-", "hardenedRuntime": false,
-    "artifactName": "Aravotix-${version}-mac-${arch}.${ext}" } }
