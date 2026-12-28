@@ -1,4 +1,0 @@
-{ "appId": "com.aravotix.studio", "directories": { "output": "dist" }, "files": ["src/**/*", "package.json"],
-  "linux": { "target": [{ "target": "deb", "arch": ["x64", "arm64"] }], "category": "Graphics",
-    "maintainer": "Aravotix <noreply@aravotix.invalid>",
-    "artifactName": "Aravotix-${version}-chromeos-${arch}.${ext}" } }
