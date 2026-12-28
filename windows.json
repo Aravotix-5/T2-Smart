@@ -1,3 +1,0 @@
-{ "appId": "com.aravotix.studio", "directories": { "output": "dist" }, "files": ["src/**/*", "package.json"],
-  "win": { "target": [{ "target": "nsis", "arch": ["x64"] }] },
-  "nsis": { "artifactName": "Aravotix-${version}-windows-setup.${ext}" } }
