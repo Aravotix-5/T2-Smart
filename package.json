@@ -7,6 +7,17 @@
   "homepage": "https://aravotix.invalid",
   "private": true,
   "main": "src/main.js",
-  "scripts": { "test": "node --test test/storage.test.js" },
-  "devDependencies": { "electron": "45.6.1", "electron-builder": "26.18.0" }
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke-test",
+    "test": "node --test test/storage.test.js",
+    "dist:win": "electron-builder --config config/windows.json",
+    "dist:mac": "electron-builder --config config/macos.json",
+    "dist:linux": "electron-builder --config config/linux.json",
+    "dist:chromeos": "electron-builder --config config/chromeos.json"
+  },
+  "devDependencies": {
+    "electron": "45.6.1",
+    "electron-builder": "26.18.0"
+  }
 }
